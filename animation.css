@@ -1,0 +1,75 @@
+body {
+  background-color: black;
+}
+
+.animat {
+  background-color: white;
+  height: 300px;
+  width: 300px;
+  color: red;
+  font-weight: bold;
+
+  /* (animaton property) */
+  /* position: relative;
+  animation-name: animate;
+  animation-timing-function: ease-in;
+  animation-duration: 3s;
+  animation-delay: 2s;
+  animation-direction: reverse;
+  animation-iteration-count: infinite; */
+
+  /* (transition property) */
+  transition-property: all;
+  transition-duration: 5s;
+  transition-delay: 1s;
+}
+
+/* (transtion use hover only) */
+.animat:hover {
+  border-radius: 100%;
+  background-color: blue;
+  color: chartreuse;
+}
+
+/* (animation style(1)) */
+/* 
+@keyframes animate {
+  from {
+    width: 100px;
+  }
+  to {
+    width: 500px;
+  } */
+
+/* @keyframes animate {
+  0% {
+    top: 0px;
+    left: 0px;
+  }
+  25% {
+    top: 200px;
+    left: 0px;
+  }
+  50% {
+    top: 200px;
+    left: 200px;
+  }
+  75% {
+    top: 0px;
+    left: 200px;
+  }
+  100% {
+    top: 0px;
+    left: 0px;
+  }
+} */
+
+/* (animation style(2)) */
+/* @keyframes animate {
+  from {
+    width: 250px;
+  }
+  to {
+    width: 1000px;
+  }
+} */
